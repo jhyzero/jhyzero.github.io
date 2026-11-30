@@ -2,6 +2,7 @@
 title: "IGBT 液冷板流热耦合仿真：速度场与温度场分析"
 description: "结合速度场和温度场，分析 IGBT 液冷板内部流动分配、局部高速区及温度分布。"
 date: 2026-11-30 10:00:00 +0800
+last_modified_at: 2026-11-30 19:15:00 +0800
 categories: [热设计, 仿真]
 tags: [IGBT, 液冷板, ANSYS, 流热耦合, 散热设计]
 ---
@@ -18,7 +19,7 @@ tags: [IGBT, 液冷板, ANSYS, 流热耦合, 散热设计]
 
 ## 温度场
 
-![IGBT 液冷板温度场仿真](/assets/images/igbt-liquid-cooling-flow-simulation/temperature-field.png)
+![IGBT 液冷板温度场仿真](/assets/images/igbt-liquid-cooling-flow-simulation/temperature-field-v2.png)
 
 温度场的计算范围为 65.016～133.253℃。新云图直接显示了三组 IGBT 模块的表面温度分布，每组模块上、下两侧的芯片区域温度较高，中部区域温度相对较低。三组模块的温度分布形态基本一致，没有出现某一组模块整体温度明显偏高的情况。
 
