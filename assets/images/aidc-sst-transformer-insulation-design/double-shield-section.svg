@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="422" viewBox="0 0 840 422" role="img" aria-labelledby="title desc">
+  <title id="title">高压绕组周围的双层屏蔽</title>
+  <desc id="desc">简化截面，从中心往外依次是高压绕组、高电位内屏蔽、环氧主绝缘和接地外屏蔽。主要电压降位于环氧。</desc>
+  <rect width="840" height="422" rx="20" fill="#f5f7f5"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#162c2c">
+    <text x="36" y="54" font-size="31" font-weight="700">高压绕组周围的双层屏蔽</text>
+    <text x="36" y="90" font-size="19" fill="#465c55">局部截面示意 · 结构尺寸不按比例</text>
+    <rect x="62" y="122" width="360" height="224" rx="29" fill="#dceee6" stroke="#347866" stroke-width="8"/>
+    <rect x="121" y="170" width="242" height="128" rx="16" fill="#fdf2dd" stroke="#a45419" stroke-width="6"/>
+    <g fill="#eab472" stroke="#8a4614" stroke-width="1.5">
+      <rect x="149" y="191" width="37" height="35" rx="5"/>
+      <rect x="198" y="191" width="37" height="35" rx="5"/>
+      <rect x="247" y="191" width="37" height="35" rx="5"/>
+      <rect x="296" y="191" width="37" height="35" rx="5"/>
+      <rect x="149" y="241" width="37" height="35" rx="5"/>
+      <rect x="198" y="241" width="37" height="35" rx="5"/>
+      <rect x="247" y="241" width="37" height="35" rx="5"/>
+      <rect x="296" y="241" width="37" height="35" rx="5"/>
+    </g>
+    <g fill="none" stroke="#526763" stroke-width="2">
+      <path d="M421 137H486"/>
+      <path d="M397 198H486"/>
+      <path d="M363 246H486"/>
+      <path d="M313 268v42h173"/>
+      <path d="M242 350v20m-17 0h34m-28 7h22m-16 7h10"/>
+    </g>
+    <g font-size="23" font-weight="700">
+      <text x="498" y="145" fill="#285e50">接地外屏蔽</text>
+      <text x="498" y="205">环氧主绝缘</text>
+      <text x="498" y="254" fill="#884818">高电位内屏蔽</text>
+      <text x="498" y="318">高压绕组</text>
+    </g>
+    <text x="498" y="350" font-size="19" fill="#465c55">主要电压降集中在环氧中</text>
+  </g>
+</svg>
