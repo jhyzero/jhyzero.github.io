@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="346" viewBox="0 0 840 346" role="img" aria-labelledby="title desc">
+  <title id="title">三峡庆云储能电站两期配置</title>
+  <desc id="desc">一期项目规模 100 MW、200 MWh，由 32 套 3.15 MW、6.709 MWh 单元组成。二期项目规模 201 MW、402 MWh，由 60 套 3.35 MW、6.709 MWh 单元组成。</desc>
+  <rect width="840" height="346" rx="20" fill="#f5f7f5"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#162c2c">
+    <text x="36" y="54" font-size="31" font-weight="700">三峡庆云储能电站两期配置</text>
+    <rect x="36" y="82" width="372" height="192" rx="14" fill="#dceee6" stroke="#87a99a" stroke-width="1.5"/>
+    <rect x="432" y="82" width="372" height="192" rx="14" fill="#e3ecef" stroke="#8caab4" stroke-width="1.5"/>
+    <g font-size="22" font-weight="700">
+      <text x="60" y="118">一期项目规模</text>
+      <text x="456" y="118">二期项目规模</text>
+    </g>
+    <g font-size="28" font-weight="700">
+      <text x="60" y="161">100 MW / 200 MWh</text>
+      <text x="456" y="161">201 MW / 402 MWh</text>
+    </g>
+    <g font-size="23" fill="#34544d">
+      <text x="60" y="216">32 套储能单元</text>
+      <text x="456" y="216">60 套储能单元</text>
+      <text x="60" y="248">单套 3.15 MW / 6.709 MWh</text>
+      <text x="456" y="248">单套 3.35 MW / 6.709 MWh</text>
+    </g>
+    <text x="36" y="316" font-size="21" fill="#465c55">一期实际装机 100.8 MW / 214.695 MWh（书中数据）</text>
+  </g>
+</svg>

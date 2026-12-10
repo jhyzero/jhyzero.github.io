@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="278" viewBox="0 0 840 278" role="img" aria-labelledby="title desc">
+  <title id="title">一次待机低压告警</title>
+  <desc id="desc">PCS 电流测量有偏差，闭环维持测量值为零，但实际发生小电流放电，最后触发电芯低压告警。</desc>
+  <rect width="840" height="278" rx="20" fill="#f5f7f5"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#162c2c">
+    <text x="36" y="54" font-size="31" font-weight="700">一次待机低压告警</text>
+    <g stroke-width="1.5">
+      <rect x="36" y="91" width="168" height="108" rx="12" fill="#e3eee9" stroke="#87a99a"/>
+      <rect x="236" y="91" width="168" height="108" rx="12" fill="#e3eee9" stroke="#87a99a"/>
+      <rect x="436" y="91" width="168" height="108" rx="12" fill="#fff0db" stroke="#c49159"/>
+      <rect x="636" y="91" width="168" height="108" rx="12" fill="#f6e4de" stroke="#c38c7c"/>
+    </g>
+    <g font-size="22" font-weight="700" text-anchor="middle">
+      <text x="120" y="135"><tspan x="120">PCS 电流</tspan><tspan x="120" dy="34">采样有偏差</tspan></text>
+      <text x="320" y="135"><tspan x="320">闭环维持</tspan><tspan x="320" dy="34">采样值为零</tspan></text>
+      <text x="520" y="135"><tspan x="520">待机时仍有</tspan><tspan x="520" dy="34">小电流放电</tspan></text>
+      <text x="720" y="135"><tspan x="720">触发电芯</tspan><tspan x="720" dy="34">低压告警</tspan></text>
+    </g>
+    <g stroke="#526763" stroke-width="2.5" fill="none">
+      <path d="M210 145h20l-6-4m6 4-6 4"/>
+      <path d="M410 145h20l-6-4m6 4-6 4"/>
+      <path d="M610 145h20l-6-4m6 4-6 4"/>
+    </g>
+    <text x="36" y="241" font-size="20" fill="#465c55">排查时对齐待机时段的 PCS 电流和 BMS 电芯电压记录。</text>
+  </g>
+</svg>
